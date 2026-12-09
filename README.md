@@ -12,7 +12,7 @@ Original `night.mp4`
 
 ## TL;DR
 
-Disclaimer: An AI Agent was tasked with overseeing the sweeps over the possible flag space. The run.sh script was extensively modified from my original by the model. Model: `Amazon Ergo 1.0`. Additionally, Gemini Neon was tasked with a second look to ensure no sensitive/secret leakage.
+Disclaimer: An AI Agent was tasked with overseeing the sweeps over the possible flag space. The run.sh script was extensively modified from my original by the model. Model: `Amazon Ergo 1.0`. Additionally, `Gemini Neon` was tasked with a second look to ensure no sensitive/secret leakage.
 
 The model did not directly ingest any media; it was only able to interact with ffmpeg via the runner script and run metrics.
 
