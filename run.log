@@ -1,5 +1,5 @@
-░▒▓ 󰛓  …/compress   main ?   11:34 
-❯ ./run.sh
+░▒▓ 󰛓  …/compress   main !   12:23 
+❯ ./run.sh                                                                                                                                                                                            ✘ 123 took 34s 
 [AV1] day 1080p -> /faststorage/Projects/dev/compress/final/day_av1_1080p.mp4
 Svt[info]: -------------------------------------------
 Svt[info]: SVT [version]:       SVT-AV1 Encoder Lib v4.3.0
@@ -41,7 +41,7 @@ SvtMalloc[info]: (29.67 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/bit
 SvtMalloc[info]: (19.92 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1030
 SvtMalloc[info]: (18.49 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1487
 SvtMalloc[info]: (18.49 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1485
-frame=  387 fps=5.9 q=40.0 Lsize=     889KiB time=00:00:32.16 bitrate= 226.4kbits/s speed=0.487x elapsed=0:01:06.08    
+frame=  387 fps=5.9 q=40.0 Lsize=     889KiB time=00:00:32.16 bitrate= 226.4kbits/s speed=0.486x elapsed=0:01:06.14    
 SvtMalloc[info]: you have no memory leak
 [AV1] day 4k -> /faststorage/Projects/dev/compress/final/day_av1_4k.mp4
 Svt[info]: -------------------------------------------
@@ -82,9 +82,9 @@ SvtMalloc[info]: (597.66 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pc
 SvtMalloc[info]: (367.08 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1479
 SvtMalloc[info]: (118.66 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/bitstream_unit.c:36
 SvtMalloc[info]: (79.69 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1030
-SvtMalloc[info]: (73.42 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1487
 SvtMalloc[info]: (73.42 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1485
-frame=  387 fps=2.6 q=39.0 Lsize=    1836KiB time=00:00:32.16 bitrate= 467.7kbits/s speed=0.218x elapsed=0:02:27.48     
+SvtMalloc[info]: (73.42 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1487
+frame=  387 fps=2.6 q=39.0 Lsize=    1836KiB time=00:00:32.16 bitrate= 467.7kbits/s speed=0.216x elapsed=0:02:28.65     
 SvtMalloc[info]: you have no memory leak
 [AV1] night 1080p -> /faststorage/Projects/dev/compress/final/night_av1_1080p.mp4
 Svt[info]: -------------------------------------------
@@ -127,7 +127,7 @@ SvtMalloc[info]: (29.67 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/bit
 SvtMalloc[info]: (19.92 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1030
 SvtMalloc[info]: (18.49 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1487
 SvtMalloc[info]: (18.49 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1485
-frame=  387 fps=5.8 q=38.0 Lsize=     927KiB time=00:00:32.16 bitrate= 236.1kbits/s speed=0.485x elapsed=0:01:06.25     
+frame=  387 fps=6.0 q=38.0 Lsize=     927KiB time=00:00:32.16 bitrate= 236.1kbits/s speed=0.496x elapsed=0:01:04.83     
 SvtMalloc[info]: you have no memory leak
 [AV1] night 4k -> /faststorage/Projects/dev/compress/final/night_av1_4k.mp4
 Svt[info]: -------------------------------------------
@@ -170,28 +170,28 @@ SvtMalloc[info]: (118.66 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/bi
 SvtMalloc[info]: (79.69 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1030
 SvtMalloc[info]: (73.42 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1485
 SvtMalloc[info]: (73.42 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1487
-frame=  387 fps=2.8 q=38.0 Lsize=    1901KiB time=00:00:32.16 bitrate= 484.2kbits/s speed=0.235x elapsed=0:02:17.10     
+frame=  387 fps=2.8 q=38.0 Lsize=    1901KiB time=00:00:32.16 bitrate= 484.2kbits/s speed=0.236x elapsed=0:02:16.34     
 SvtMalloc[info]: you have no memory leak
 [VP9] day 1080p pass 1 -> stats
-[out#0/null @ 0x555d9b63d840] Output file is empty, nothing was encoded/A elapsed=0:00:02.00    
-frame=    0 fps=0.0 q=0.0 Lsize=N/A time=N/A bitrate=N/A speed=N/A elapsed=0:00:02.23    
+[out#0/null @ 0x556812a7f840] Output file is empty, nothing was encoded/A elapsed=0:00:02.00    
+frame=    0 fps=0.0 q=0.0 Lsize=N/A time=N/A bitrate=N/A speed=N/A elapsed=0:00:02.25    
 [VP9] day 1080p pass 2 -> /faststorage/Projects/dev/compress/final/day_vp9_1080p.webm
-frame=  387 fps= 12 q=34.0 Lsize=    1703KiB time=00:00:32.25 bitrate= 432.5kbits/s speed=0.961x elapsed=0:00:33.54    
+frame=  387 fps= 12 q=34.0 Lsize=    1703KiB time=00:00:32.25 bitrate= 432.5kbits/s speed=0.96x elapsed=0:00:33.59    
 [VP9] day 4k pass 1 -> stats
-[out#0/null @ 0x55cb82741840] Output file is empty, nothing was encoded/A elapsed=0:00:03.50    
-frame=    0 fps=0.0 q=0.0 Lsize=N/A time=N/A bitrate=N/A speed=N/A elapsed=0:00:03.52    
+[out#0/null @ 0x558cf9008840] Output file is empty, nothing was encoded/A elapsed=0:00:03.50    
+frame=    0 fps=0.0 q=0.0 Lsize=N/A time=N/A bitrate=N/A speed=N/A elapsed=0:00:03.64    
 [VP9] day 4k pass 2 -> /faststorage/Projects/dev/compress/final/day_vp9_4k.webm
-frame=  387 fps=4.7 q=34.0 Lsize=    3392KiB time=00:00:32.25 bitrate= 861.6kbits/s speed=0.39x elapsed=0:01:22.70     
+frame=  387 fps=4.6 q=34.0 Lsize=    3392KiB time=00:00:32.25 bitrate= 861.6kbits/s speed=0.385x elapsed=0:01:23.72    
 [VP9] night 1080p pass 1 -> stats
-[out#0/null @ 0x55ffa4e63840] Output file is empty, nothing was encoded/A elapsed=0:00:02.00    
-frame=    0 fps=0.0 q=0.0 Lsize=N/A time=N/A bitrate=N/A speed=N/A elapsed=0:00:02.37    
+[out#0/null @ 0x556c62e8a840] Output file is empty, nothing was encoded/A elapsed=0:00:02.00    
+frame=    0 fps=0.0 q=0.0 Lsize=N/A time=N/A bitrate=N/A speed=N/A elapsed=0:00:02.41    
 [VP9] night 1080p pass 2 -> /faststorage/Projects/dev/compress/final/night_vp9_1080p.webm
-frame=  387 fps= 11 q=34.0 Lsize=    1747KiB time=00:00:32.25 bitrate= 443.8kbits/s speed=0.915x elapsed=0:00:35.26    
+frame=  387 fps= 11 q=34.0 Lsize=    1747KiB time=00:00:32.25 bitrate= 443.8kbits/s speed=0.926x elapsed=0:00:34.84    
 [VP9] night 4k pass 1 -> stats
-[out#0/null @ 0x5642c876d840] Output file is empty, nothing was encoded/A elapsed=0:00:04.00    
-frame=    0 fps=0.0 q=0.0 Lsize=N/A time=N/A bitrate=N/A speed=N/A elapsed=0:00:04.22    
+[out#0/null @ 0x563f489ec840] Output file is empty, nothing was encoded/A elapsed=0:00:03.50    
+frame=    0 fps=0.0 q=0.0 Lsize=N/A time=N/A bitrate=N/A speed=N/A elapsed=0:00:03.91    
 [VP9] night 4k pass 2 -> /faststorage/Projects/dev/compress/final/night_vp9_4k.webm
-frame=  387 fps=4.4 q=34.0 Lsize=    3822KiB time=00:00:32.25 bitrate= 970.9kbits/s speed=0.363x elapsed=0:01:28.84    
+frame=  387 fps=4.5 q=34.0 Lsize=    3822KiB time=00:00:32.25 bitrate= 970.9kbits/s speed=0.371x elapsed=0:01:26.88    
 Done. Outputs in /faststorage/Projects/dev/compress/final
 /faststorage/Projects/dev/compress/final/day_av1_1080p.mp4 910256 bytes
 /faststorage/Projects/dev/compress/final/day_av1_4k.mp4 1880352 bytes

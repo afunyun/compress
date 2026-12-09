@@ -1,6 +1,60 @@
-# Wallpaper compression time waster
+# FFMPEG AV1 & VP9 compression testing for an animated wallpaper
 
-See RESULTS.md
+Original `day.mp4`
+
+- `Size: 80.1 MiB (83,984,409 bytes)`
+- `MD5: 1403b9e1c6f7fe904f9702bbf1c4cb46`
+
+Orignal `night.mp4`
+
+- `Size: 92.7 MiB (97,221,457 bytes)`
+- `MD5: 1b000d4d5fe30d6c75ca61cc37800ce2`
+
+## TL;DR
+
+Disclaimer: An AI Agent was tasked with overseeing the sweeps over the possible flag space. The run.sh script was extensively modified from my original by the model. Model: `Amazon Ergo 1.0`.
+
+The model did not directly ingest any media, it was only able to interact with ffmpeg via the runner script and run metrics.
+
+Results verified and reproduced by myself and the .md documentation in this repo is a combination of Ergo's notes (the tables, encoder, flag notes are laregly based on these) and my own. Conclusions are my own and quality judgement is metric-driven with subjective viewing as a spot check.
+
+## Recommended AV1 (SVT-AV1)
+
+### Best overall quality + size
+
+`libsvtav1`, 10-bit, `-preset 0`, `-crf 41`, `tune=1`, `enable-qm=1:qm-min=0:keyint=500`, 12 fps.
+
+| Clip  | Resolution |     Bytes |  VMAF | PSNR-Y | SSIM-Y |   NEG |
+|-------|------------|----------:|------:|-------:|-------:|------:|
+| day   | 1080p      |   910,256 | 92.60 |  46.51 | 0.9885 | 90.58 |
+| night | 1080p      |   949,201 | 92.19 |  46.72 | 0.9900 | 90.19 |
+| day   | 4K         | 1,880,352 | 97.01 |  47.86 | 0.9885 | 95.54 |
+| night | 4K         | 1,946,987 | 96.58 |  48.17 | 0.9904 | 95.18 |
+
+## VP9
+
+### Best hardware/decoder compatibility
+
+8-bit VP9 Profile 0, 2-pass, `-cpu-used 0`, `-row-mt 1`, `-tile-columns 0`, `-crf 34`, `-g 500`, `-auto-alt-ref 1`, `-lag-in-frames 25`, `-arnr-maxframes 7`, `-arnr-strength 4`.
+
+| Clip  | Resolution |     Bytes |  VMAF | PSNR-Y | SSIM-Y |   NEG |
+|-------|------------|----------:|------:|-------:|-------:|------:|
+| day   | 1080p      | 1,743,534 | 92.36 |  46.45 | 0.9887 | 90.60 |
+| night | 1080p      | 1,789,060 | 92.18 |  46.74 | 0.9903 | 90.41 |
+| day   | 4K         | 3,473,180 | 96.84 |  47.86 | 0.9889 | 95.43 |
+| night | 4K         | 3,913,920 | 96.68 |  48.55 | 0.9914 | 95.37 |
+
+Run `./run.sh` to encode every MP4 beside the script, or `./run.sh "/path/to/my video.mov"` to encode a single video. Relative input paths are resolved from your current directory. Outputs default to `final/` beside the script.
+
+AV1 Default:
+
+- SVT-AV1 (`libsvtav1`), 10-bit, `-preset 0`, `-crf 41`, `tune=1`, `enable-qm=1:qm-min=0:keyint=500`, 12 fps.
+
+VP9 Default:
+
+- VPX-VP9 (`libvpx-vp9`), Profile 0, 2-pass, `-cpu-used 0`, `-row-mt 1`, `-tile-columns 0`, `-crf 34`, `-g 500`, `-auto-alt-ref 1`, `-lag-in-frames 25`, `-arnr-maxframes 7`, `-arnr-strength 4`.
+
+See RESULTS.md for alternatives
 
 ## Method
 

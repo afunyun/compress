@@ -29,8 +29,37 @@ AV1_CRF="${AV1_CRF:-41}"
 VP9_CRF="${VP9_CRF:-34}"
 SVT_PRESET="${SVT_PRESET:-0}"
 CODECS="${CODECS:-av1 vp9}"
-CLIPS="${CLIPS:-day night}"
 RESOLUTIONS="${RESOLUTIONS:-1080p 4k}"
+
+shopt -s dotglob
+inputs=()
+if (( $# > 1 )); then
+  echo "Usage: $0 [video-file]" >&2
+  exit 2
+elif (( $# == 1 )); then
+  case "$1" in
+    /*) inputs=("$1") ;;
+    *)  inputs=("$PWD/$1") ;;
+  esac
+elif [[ -n ${CLIPS:-} ]]; then
+  for clip in $CLIPS; do
+    inputs+=("$SRC_DIR/$clip.mp4")
+  done
+else
+  for video in "$SRC_DIR"/*.[mM][pP]4; do
+    if [[ -f "$video" ]]; then inputs+=("$video"); fi
+  done
+  if (( ${#inputs[@]} == 0 )); then
+    echo "No MP4 files found in $SRC_DIR" >&2
+    exit 1
+  fi
+fi
+for video in "${inputs[@]}"; do
+  if [[ ! -f "$video" || ! -r "$video" ]]; then
+    echo "Cannot read video file: $video" >&2
+    exit 1
+  fi
+done
 
 mkdir -p "$OUT_DIR"
 PASS_DIR="$(mktemp -d "${TMPDIR:-/tmp}/vp9-pass.XXXXXX")"
@@ -60,11 +89,11 @@ common_out=(-map 0:v:0 -map_metadata -1
   -color_range tv -colorspace bt709 -color_trc bt709 -color_primaries bt709)
 
 encode_av1() {
-  local clip="$1" res="$2"
+  local video="$1" clip="$2" res="$3"
   local out="$OUT_DIR/${clip}_av1_${res}.mp4"
   echo "[AV1] $clip $res -> $out"
   ffmpeg -y -hide_banner -loglevel warning -stats \
-    -i "$SRC_DIR/$clip.mp4" "${common_out[@]}" \
+    -i "$video" "${common_out[@]}" \
     -vf "$(filters_for "$res")" -r "$FPS" \
     -c:v libsvtav1 -pix_fmt yuv420p10le \
     -preset "$SVT_PRESET" -crf "$AV1_CRF" \
@@ -73,11 +102,11 @@ encode_av1() {
 }
 
 encode_vp9() {
-  local clip="$1" res="$2"
+  local video="$1" clip="$2" res="$3"
   local out="$OUT_DIR/${clip}_vp9_${res}.webm"
   local passlog="$PASS_DIR/${clip}_${res}"
   local vf; vf="$(filters_for "$res")"
-  local common=(-y -hide_banner -loglevel warning -stats -i "$SRC_DIR/$clip.mp4"
+  local common=(-y -hide_banner -loglevel warning -stats -i "$video"
     "${common_out[@]}" -vf "$vf" -r "$FPS"
     -c:v libvpx-vp9 -pix_fmt yuv420p -profile:v 0 \
     -b:v 0 -crf "$VP9_CRF" -g 500 -deadline good \
@@ -94,11 +123,13 @@ encode_vp9() {
 }
 
 for codec in $CODECS; do
-  for clip in $CLIPS; do
+  for video in "${inputs[@]}"; do
+    filename="${video##*/}"
+    clip="${filename%.*}"
     for res in $RESOLUTIONS; do
       case "$codec" in
-        av1) encode_av1 "$clip" "$res" ;;
-        vp9) encode_vp9 "$clip" "$res" ;;
+        av1) encode_av1 "$video" "$clip" "$res" ;;
+        vp9) encode_vp9 "$video" "$clip" "$res" ;;
         *) echo "unknown codec: $codec" >&2; exit 2 ;;
       esac
     done
