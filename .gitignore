@@ -9,4 +9,4 @@
 *.flac
 *.wav
 *.ogg
-*.log
+ffmpeg2pass*.log

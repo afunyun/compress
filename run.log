@@ -1,0 +1,203 @@
+░▒▓ 󰛓  …/compress   main ?   11:34 
+❯ ./run.sh
+[AV1] day 1080p -> /faststorage/Projects/dev/compress/final/day_av1_1080p.mp4
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:       SVT-AV1 Encoder Lib v4.3.0
+Svt[info]: SVT [build]  :       GCC 16.2.1 20260810      64 bit
+Svt[info]: LIB Build date: Nov 10 2026 11:46:08
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 6
+Svt[info]: Number of PPCS 305
+Svt[info]: [asm level on system : up to avx512icl]
+Svt[info]: [asm level selected : up to avx512icl]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile   tier Main       level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator               : 1920 / 1080 / 12 / 1
+Svt[info]: SVT [config]: bit-depth / color format                                       : 10 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct                                    : 0 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type                      : 500 / 32 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor                                         : CRF / 41.00 
+Svt[info]: SVT [config]: AQ mode / Variance Boost                                       : 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias                            : 0 / 0
+Svt[info]: SVT [config]: QP scale compress strength                                     : 0
+Svt[info]: -------------------------------------------
+SvtMalloc[info]: SVT Memory Usage:
+SvtMalloc[info]:     total allocated memory:       5.68 GB
+SvtMalloc[info]:         malloced memory:          1.51 GB
+SvtMalloc[info]:         callocated memory:        292.18 MB
+SvtMalloc[info]:         allocated aligned memory: 3.88 GB
+SvtMalloc[info]:     mutex count: 7795
+SvtMalloc[info]:     semaphore count: 1202
+SvtMalloc[info]:     thread count: 82
+SvtMalloc[info]:     hash table fulless: 0.050948, hash bucket is healthy
+SvtMalloc[info]: top 10 malloced memory locations:
+SvtMalloc[info]: (343.80 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:115
+SvtMalloc[info]: (298.83 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/coding_unit.c:137
+SvtMalloc[info]: (282.41 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:116
+SvtMalloc[info]: (166.41 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1476
+SvtMalloc[info]: (149.41 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1070
+SvtMalloc[info]: (92.45 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1479
+SvtMalloc[info]: (29.67 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/bitstream_unit.c:36
+SvtMalloc[info]: (19.92 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1030
+SvtMalloc[info]: (18.49 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1487
+SvtMalloc[info]: (18.49 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1485
+frame=  387 fps=5.9 q=40.0 Lsize=     889KiB time=00:00:32.16 bitrate= 226.4kbits/s speed=0.487x elapsed=0:01:06.08    
+SvtMalloc[info]: you have no memory leak
+[AV1] day 4k -> /faststorage/Projects/dev/compress/final/day_av1_4k.mp4
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:       SVT-AV1 Encoder Lib v4.3.0
+Svt[info]: SVT [build]  :       GCC 16.2.1 20260810      64 bit
+Svt[info]: LIB Build date: Nov 10 2026 11:46:08
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 6
+Svt[info]: Number of PPCS 305
+Svt[info]: [asm level on system : up to avx512icl]
+Svt[info]: [asm level selected : up to avx512icl]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile   tier Main       level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator               : 3840 / 2160 / 12 / 1
+Svt[info]: SVT [config]: bit-depth / color format                                       : 10 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct                                    : 0 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type                      : 500 / 32 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor                                         : CRF / 41.00 
+Svt[info]: SVT [config]: AQ mode / Variance Boost                                       : 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias                            : 0 / 0
+Svt[info]: SVT [config]: QP scale compress strength                                     : 0
+Svt[info]: -------------------------------------------
+SvtMalloc[info]: SVT Memory Usage:
+SvtMalloc[info]:     total allocated memory:       20.23 GB
+SvtMalloc[info]:         malloced memory:          5.83 GB
+SvtMalloc[info]:         callocated memory:        1.02 GB
+SvtMalloc[info]:         allocated aligned memory: 13.38 GB
+SvtMalloc[info]:     mutex count: 13452
+SvtMalloc[info]:     semaphore count: 1334
+SvtMalloc[info]:     thread count: 124
+SvtMalloc[info]:     hash table fulless: 0.168183, hash bucket is healthy
+SvtMalloc[info]: top 10 malloced memory locations:
+SvtMalloc[info]: (1.34 GB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:115
+SvtMalloc[info]: (1.17 GB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/coding_unit.c:137
+SvtMalloc[info]: (1.10 GB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:116
+SvtMalloc[info]: (660.75 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1476
+SvtMalloc[info]: (597.66 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1070
+SvtMalloc[info]: (367.08 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1479
+SvtMalloc[info]: (118.66 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/bitstream_unit.c:36
+SvtMalloc[info]: (79.69 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1030
+SvtMalloc[info]: (73.42 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1487
+SvtMalloc[info]: (73.42 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1485
+frame=  387 fps=2.6 q=39.0 Lsize=    1836KiB time=00:00:32.16 bitrate= 467.7kbits/s speed=0.218x elapsed=0:02:27.48     
+SvtMalloc[info]: you have no memory leak
+[AV1] night 1080p -> /faststorage/Projects/dev/compress/final/night_av1_1080p.mp4
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:       SVT-AV1 Encoder Lib v4.3.0
+Svt[info]: SVT [build]  :       GCC 16.2.1 20260810      64 bit
+Svt[info]: LIB Build date: Nov 10 2026 11:46:08
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 6
+Svt[info]: Number of PPCS 305
+Svt[info]: [asm level on system : up to avx512icl]
+Svt[info]: [asm level selected : up to avx512icl]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile   tier Main       level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator               : 1920 / 1080 / 12 / 1
+Svt[info]: SVT [config]: bit-depth / color format                                       : 10 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct                                    : 0 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type                      : 500 / 32 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor                                         : CRF / 41.00 
+Svt[info]: SVT [config]: AQ mode / Variance Boost                                       : 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias                            : 0 / 0
+Svt[info]: SVT [config]: QP scale compress strength                                     : 0
+Svt[info]: -------------------------------------------
+SvtMalloc[info]: SVT Memory Usage:
+SvtMalloc[info]:     total allocated memory:       5.68 GB
+SvtMalloc[info]:         malloced memory:          1.51 GB
+SvtMalloc[info]:         callocated memory:        292.18 MB
+SvtMalloc[info]:         allocated aligned memory: 3.88 GB
+SvtMalloc[info]:     mutex count: 7795
+SvtMalloc[info]:     semaphore count: 1202
+SvtMalloc[info]:     thread count: 82
+SvtMalloc[info]:     hash table fulless: 0.050948, hash bucket is healthy
+SvtMalloc[info]: top 10 malloced memory locations:
+SvtMalloc[info]: (343.80 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:115
+SvtMalloc[info]: (298.83 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/coding_unit.c:137
+SvtMalloc[info]: (282.41 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:116
+SvtMalloc[info]: (166.41 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1476
+SvtMalloc[info]: (149.41 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1070
+SvtMalloc[info]: (92.45 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1479
+SvtMalloc[info]: (29.67 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/bitstream_unit.c:36
+SvtMalloc[info]: (19.92 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1030
+SvtMalloc[info]: (18.49 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1487
+SvtMalloc[info]: (18.49 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1485
+frame=  387 fps=5.8 q=38.0 Lsize=     927KiB time=00:00:32.16 bitrate= 236.1kbits/s speed=0.485x elapsed=0:01:06.25     
+SvtMalloc[info]: you have no memory leak
+[AV1] night 4k -> /faststorage/Projects/dev/compress/final/night_av1_4k.mp4
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:       SVT-AV1 Encoder Lib v4.3.0
+Svt[info]: SVT [build]  :       GCC 16.2.1 20260810      64 bit
+Svt[info]: LIB Build date: Nov 10 2026 11:46:08
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 6
+Svt[info]: Number of PPCS 305
+Svt[info]: [asm level on system : up to avx512icl]
+Svt[info]: [asm level selected : up to avx512icl]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile   tier Main       level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator               : 3840 / 2160 / 12 / 1
+Svt[info]: SVT [config]: bit-depth / color format                                       : 10 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct                                    : 0 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type                      : 500 / 32 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor                                         : CRF / 41.00 
+Svt[info]: SVT [config]: AQ mode / Variance Boost                                       : 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias                            : 0 / 0
+Svt[info]: SVT [config]: QP scale compress strength                                     : 0
+Svt[info]: -------------------------------------------
+SvtMalloc[info]: SVT Memory Usage:
+SvtMalloc[info]:     total allocated memory:       20.23 GB
+SvtMalloc[info]:         malloced memory:          5.83 GB
+SvtMalloc[info]:         callocated memory:        1.02 GB
+SvtMalloc[info]:         allocated aligned memory: 13.38 GB
+SvtMalloc[info]:     mutex count: 13452
+SvtMalloc[info]:     semaphore count: 1334
+SvtMalloc[info]:     thread count: 124
+SvtMalloc[info]:     hash table fulless: 0.168183, hash bucket is healthy
+SvtMalloc[info]: top 10 malloced memory locations:
+SvtMalloc[info]: (1.34 GB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:115
+SvtMalloc[info]: (1.17 GB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/coding_unit.c:137
+SvtMalloc[info]: (1.10 GB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:116
+SvtMalloc[info]: (660.75 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1476
+SvtMalloc[info]: (597.66 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1070
+SvtMalloc[info]: (367.08 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1479
+SvtMalloc[info]: (118.66 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/bitstream_unit.c:36
+SvtMalloc[info]: (79.69 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1030
+SvtMalloc[info]: (73.42 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1485
+SvtMalloc[info]: (73.42 MB): /usr/src/debug/svt-av1/SVT-AV1/Source/Lib/Codec/pcs.c:1487
+frame=  387 fps=2.8 q=38.0 Lsize=    1901KiB time=00:00:32.16 bitrate= 484.2kbits/s speed=0.235x elapsed=0:02:17.10     
+SvtMalloc[info]: you have no memory leak
+[VP9] day 1080p pass 1 -> stats
+[out#0/null @ 0x555d9b63d840] Output file is empty, nothing was encoded/A elapsed=0:00:02.00    
+frame=    0 fps=0.0 q=0.0 Lsize=N/A time=N/A bitrate=N/A speed=N/A elapsed=0:00:02.23    
+[VP9] day 1080p pass 2 -> /faststorage/Projects/dev/compress/final/day_vp9_1080p.webm
+frame=  387 fps= 12 q=34.0 Lsize=    1703KiB time=00:00:32.25 bitrate= 432.5kbits/s speed=0.961x elapsed=0:00:33.54    
+[VP9] day 4k pass 1 -> stats
+[out#0/null @ 0x55cb82741840] Output file is empty, nothing was encoded/A elapsed=0:00:03.50    
+frame=    0 fps=0.0 q=0.0 Lsize=N/A time=N/A bitrate=N/A speed=N/A elapsed=0:00:03.52    
+[VP9] day 4k pass 2 -> /faststorage/Projects/dev/compress/final/day_vp9_4k.webm
+frame=  387 fps=4.7 q=34.0 Lsize=    3392KiB time=00:00:32.25 bitrate= 861.6kbits/s speed=0.39x elapsed=0:01:22.70     
+[VP9] night 1080p pass 1 -> stats
+[out#0/null @ 0x55ffa4e63840] Output file is empty, nothing was encoded/A elapsed=0:00:02.00    
+frame=    0 fps=0.0 q=0.0 Lsize=N/A time=N/A bitrate=N/A speed=N/A elapsed=0:00:02.37    
+[VP9] night 1080p pass 2 -> /faststorage/Projects/dev/compress/final/night_vp9_1080p.webm
+frame=  387 fps= 11 q=34.0 Lsize=    1747KiB time=00:00:32.25 bitrate= 443.8kbits/s speed=0.915x elapsed=0:00:35.26    
+[VP9] night 4k pass 1 -> stats
+[out#0/null @ 0x5642c876d840] Output file is empty, nothing was encoded/A elapsed=0:00:04.00    
+frame=    0 fps=0.0 q=0.0 Lsize=N/A time=N/A bitrate=N/A speed=N/A elapsed=0:00:04.22    
+[VP9] night 4k pass 2 -> /faststorage/Projects/dev/compress/final/night_vp9_4k.webm
+frame=  387 fps=4.4 q=34.0 Lsize=    3822KiB time=00:00:32.25 bitrate= 970.9kbits/s speed=0.363x elapsed=0:01:28.84    
+Done. Outputs in /faststorage/Projects/dev/compress/final
+/faststorage/Projects/dev/compress/final/day_av1_1080p.mp4 910256 bytes
+/faststorage/Projects/dev/compress/final/day_av1_4k.mp4 1880352 bytes
+/faststorage/Projects/dev/compress/final/day_vp9_1080p.webm 1743534 bytes
+/faststorage/Projects/dev/compress/final/day_vp9_4k.webm 3473180 bytes
+/faststorage/Projects/dev/compress/final/night_av1_1080p.mp4 949201 bytes
+/faststorage/Projects/dev/compress/final/night_av1_4k.mp4 1946987 bytes
+/faststorage/Projects/dev/compress/final/night_vp9_1080p.webm 1789060 bytes
+/faststorage/Projects/dev/compress/final/night_vp9_4k.webm 3913920 bytes
