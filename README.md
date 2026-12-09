@@ -5,18 +5,18 @@ Original `day.mp4`
 - `Size: 80.1 MiB (83,984,409 bytes)`
 - `MD5: 1403b9e1c6f7fe904f9702bbf1c4cb46`
 
-Orignal `night.mp4`
+Original `night.mp4`
 
 - `Size: 92.7 MiB (97,221,457 bytes)`
 - `MD5: 1b000d4d5fe30d6c75ca61cc37800ce2`
 
 ## TL;DR
 
-Disclaimer: An AI Agent was tasked with overseeing the sweeps over the possible flag space. The run.sh script was extensively modified from my original by the model. Model: `Amazon Ergo 1.0`.
+Disclaimer: An AI Agent was tasked with overseeing the sweeps over the possible flag space. The run.sh script was extensively modified from my original by the model. Model: `Amazon Ergo 1.0`. Additionally, Gemini Neon was tasked with a second look to ensure no sensitive/secret leakage.
 
-The model did not directly ingest any media, it was only able to interact with ffmpeg via the runner script and run metrics.
+The model did not directly ingest any media; it was only able to interact with ffmpeg via the runner script and run metrics.
 
-Results verified and reproduced by myself and the .md documentation in this repo is a combination of Ergo's notes (the tables, encoder, flag notes are laregly based on these) and my own. Conclusions are my own and quality judgement is metric-driven with subjective viewing as a spot check.
+Results verified and reproduced by myself and the .md documentation in this repo is a combination of Ergo's notes (the tables, encoder, flag notes are largely based on these) and my own. Conclusions are my own and quality judgement is metric-driven with subjective viewing as a spot check.
 
 ## Recommended AV1 (SVT-AV1)
 
@@ -54,7 +54,7 @@ VP9 Default:
 
 - VPX-VP9 (`libvpx-vp9`), Profile 0, 2-pass, `-cpu-used 0`, `-row-mt 1`, `-tile-columns 0`, `-crf 34`, `-g 500`, `-auto-alt-ref 1`, `-lag-in-frames 25`, `-arnr-maxframes 7`, `-arnr-strength 4`.
 
-See RESULTS.md for alternatives
+See [RESULTS.md](RESULTS.md) for alternatives.
 
 ## Method
 
