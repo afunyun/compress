@@ -59,3 +59,17 @@ CODECS=av1 ./run.sh          # AV1 only
 SVT_PRESET=1 ./run.sh        # faster AV1 encode
 OUT_DIR=/tmp/wallpapers ./run.sh
 ```
+
+```log
+Done. Outputs in /faststorage/Projects/dev/compress/final
+/faststorage/Projects/dev/compress/final/day_av1_1080p.mp4 910256 bytes
+/faststorage/Projects/dev/compress/final/day_av1_4k.mp4 1880352 bytes
+/faststorage/Projects/dev/compress/final/day_vp9_1080p.webm 1743534 bytes
+/faststorage/Projects/dev/compress/final/day_vp9_4k.webm 3473180 bytes
+/faststorage/Projects/dev/compress/final/night_av1_1080p.mp4 949201 bytes
+/faststorage/Projects/dev/compress/final/night_av1_4k.mp4 1946987 bytes
+/faststorage/Projects/dev/compress/final/night_vp9_1080p.webm 1789060 bytes
+/faststorage/Projects/dev/compress/final/night_vp9_4k.webm 3913920 bytes
+```
+
+See `run.log` for the full output of running with defaults.
