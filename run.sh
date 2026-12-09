@@ -14,7 +14,7 @@
 #   1080p < 1 MB  (day 0.91 MB, night 0.95 MB)
 #
 # Useful overrides:
-#   AV1_CRF=42 ./run.sh          # smallest AV1 that still cleared the quality checkss
+#   AV1_CRF=42 ./run.sh          # smallest AV1 that still cleared the quality checks
 #   FPS=15 ./run.sh              # smoother motion, ~4-5% larger
 #   FPS=10 ./run.sh              # ~12% smaller, more temporal judder
 #   SVT_PRESET=1 ./run.sh        # much faster AV1 encode, ~1-2% larger

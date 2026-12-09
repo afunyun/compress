@@ -10,7 +10,7 @@
 | day   | 4K         | 1,880,352 | 97.01 |  47.86 | 0.9885 | 95.54 |
 | night | 4K         | 1,946,987 | 96.58 |  48.17 | 0.9904 | 95.18 |
 
-All four clear the original-output checkss with margin and stay under the size targets.
+All four clear the original-output checks with margin and stay under the size targets.
 
 ## Smaller AV1: CRF 42
 
@@ -47,7 +47,7 @@ For the best hardware/decoder compatibility, use 8-bit VP9 Profile 0, 2-pass, `-
 | day   | 4K         | 3,473,180 | 96.84 |  47.86 | 0.9889 | 95.43 |
 | night | 4K         | 3,913,920 | 96.68 |  48.55 | 0.9914 | 95.37 |
 
-These are roughly twice the AV1 size, but they also clear the quality checkss and are the safer choice if the wallpaper plugin only decodes VP9 reliably.
+These are roughly twice the AV1 size, but they also clear the quality checks and are the safer choice if the wallpaper plugin only decodes VP9 reliably.
 
 ## Reproduce
 
